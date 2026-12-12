@@ -1,0 +1,387 @@
+[
+  {
+    "id": "q01",
+    "type": "factual",
+    "question": "How many days of annual leave do full-time employees get?",
+    "expected_sources": [
+      {
+        "source": "employee_handbook_2026.pdf",
+        "section": "Annual leave"
+      }
+    ],
+    "must_include": [
+      "24"
+    ],
+    "reference": "24 days of paid annual leave per calendar year, plus public holidays."
+  },
+  {
+    "id": "q02",
+    "type": "conflict",
+    "question": "How many paid sick days do employees get?",
+    "expected_sources": [
+      {
+        "source": "employee_handbook_2026.pdf",
+        "section": "Sick leave"
+      }
+    ],
+    "must_include": [
+      "12"
+    ],
+    "reference": "12 paid sick days per calendar year (the archived 2024 policy said 10)."
+  },
+  {
+    "id": "q03",
+    "type": "conflict",
+    "question": "How many days per week can I work from home?",
+    "expected_sources": [
+      {
+        "source": "employee_handbook_2026.pdf",
+        "section": "Remote work"
+      }
+    ],
+    "must_include": [
+      "3"
+    ],
+    "reference": "Up to 3 days per week, agreed with your manager."
+  },
+  {
+    "id": "q04",
+    "type": "factual",
+    "question": "When do I need a doctor's note for sick leave?",
+    "expected_sources": [
+      {
+        "source": "employee_handbook_2026.pdf",
+        "section": "Sick leave"
+      }
+    ],
+    "must_include": [
+      "3"
+    ],
+    "reference": "For absences of more than 3 consecutive days."
+  },
+  {
+    "id": "q05",
+    "type": "factual",
+    "question": "How long is paid parental leave for a primary caregiver?",
+    "expected_sources": [
+      {
+        "source": "employee_handbook_2026.pdf",
+        "section": "Parental leave"
+      }
+    ],
+    "must_include": [
+      "26"
+    ],
+    "reference": "26 weeks at full pay, for employees with at least 6 months of service."
+  },
+  {
+    "id": "q06",
+    "type": "factual",
+    "question": "What is the daily meal allowance when travelling for work from the London office?",
+    "expected_sources": [
+      {
+        "source": "employee_handbook_2026.pdf",
+        "section": "Expenses"
+      }
+    ],
+    "must_include": [
+      "40"
+    ],
+    "reference": "GBP 40 per day."
+  },
+  {
+    "id": "q07",
+    "type": "factual",
+    "question": "Who has to approve an expense of $3,000?",
+    "expected_sources": [
+      {
+        "source": "employee_handbook_2026.pdf",
+        "section": "Expenses"
+      }
+    ],
+    "must_include": [
+      "department head"
+    ],
+    "reference": "Your manager and your department head."
+  },
+  {
+    "id": "q08",
+    "type": "factual",
+    "question": "How big is the yearly learning budget?",
+    "expected_sources": [
+      {
+        "source": "employee_handbook_2026.pdf",
+        "section": "Learning"
+      }
+    ],
+    "must_include": [
+      "1,000|1000"
+    ],
+    "reference": "$1,000 per year for courses, books and conferences."
+  },
+  {
+    "id": "q09",
+    "type": "exact_code",
+    "question": "What does error NC-4031 mean?",
+    "expected_sources": [
+      {
+        "source": "api_error_codes.md",
+        "section": "NC-4031"
+      }
+    ],
+    "must_include": [
+      "expire"
+    ],
+    "reference": "The access token expired (they last 60 minutes); call POST /v2/auth/refresh with the refresh token."
+  },
+  {
+    "id": "q10",
+    "type": "exact_code",
+    "question": "How do I fix error NC-4032?",
+    "expected_sources": [
+      {
+        "source": "api_error_codes.md",
+        "section": "NC-4032"
+      }
+    ],
+    "must_include": [
+      "log in"
+    ],
+    "reference": "The token was revoked; refreshing won't work, the user must log in again."
+  },
+  {
+    "id": "q11",
+    "type": "exact_code",
+    "question": "What causes error NC-3002?",
+    "expected_sources": [
+      {
+        "source": "api_error_codes.md",
+        "section": "NC-3002"
+      }
+    ],
+    "must_include": [
+      "unique|already exists"
+    ],
+    "reference": "The bucket name already exists; bucket names are globally unique across all customers."
+  },
+  {
+    "id": "q12",
+    "type": "exact_code",
+    "question": "What does the X-RateLimit-Remaining header tell me?",
+    "expected_sources": [
+      {
+        "source": "api_rate_limits.md",
+        "section": "Rate limit headers"
+      }
+    ],
+    "must_include": [
+      "left|remaining"
+    ],
+    "reference": "How many requests you have left in the current minute."
+  },
+  {
+    "id": "q13",
+    "type": "factual",
+    "question": "What is the API rate limit on the Pro plan?",
+    "expected_sources": [
+      {
+        "source": "api_rate_limits.md",
+        "section": "Limits by plan"
+      }
+    ],
+    "must_include": [
+      "600"
+    ],
+    "reference": "600 requests per minute, burst limit 1,000, 1,000,000 requests per day."
+  },
+  {
+    "id": "q14",
+    "type": "paraphrase",
+    "question": "Can I use text messages as my second login factor?",
+    "expected_sources": [
+      {
+        "source": "security_policy.pdf",
+        "section": "Passwords and multi-factor"
+      }
+    ],
+    "must_include": [
+      "SMS|text message"
+    ],
+    "reference": "No. SMS codes are not allowed as a second factor; use a YubiKey (required for production) or an authenticator app."
+  },
+  {
+    "id": "q15",
+    "type": "paraphrase",
+    "question": "How quickly do I have to tell someone if my work laptop gets stolen?",
+    "expected_sources": [
+      {
+        "source": "security_policy.pdf",
+        "section": "Reporting security incidents"
+      }
+    ],
+    "must_include": [
+      "1 hour|one hour"
+    ],
+    "reference": "Within 1 hour: report to security@nimbuscloud.example or #sec-incidents, and tell IT in #it-help."
+  },
+  {
+    "id": "q16",
+    "type": "paraphrase",
+    "question": "How long can one of our serverless functions run before it gets stopped?",
+    "expected_sources": [
+      {
+        "source": "product_overview.md",
+        "section": "Nimbus Functions"
+      }
+    ],
+    "must_include": [
+      "15"
+    ],
+    "reference": "15 minutes per invocation."
+  },
+  {
+    "id": "q17",
+    "type": "factual",
+    "question": "Which regions is NimbusCloud available in?",
+    "expected_sources": [
+      {
+        "source": "product_overview.md",
+        "section": "Regions"
+      }
+    ],
+    "must_include": [
+      "Mumbai",
+      "London",
+      "Austin"
+    ],
+    "reference": "in-west-1 (Mumbai), uk-south-1 (London) and us-central-1 (Austin)."
+  },
+  {
+    "id": "q18",
+    "type": "factual",
+    "question": "What is the first response time for a Severity 1 incident on the Enterprise plan?",
+    "expected_sources": [
+      {
+        "source": "product_overview.md",
+        "section": "Support plans"
+      }
+    ],
+    "must_include": [
+      "1 hour|one hour"
+    ],
+    "reference": "Within 1 hour."
+  },
+  {
+    "id": "q19",
+    "type": "multi_doc",
+    "question": "I lost my YubiKey. Who should I tell?",
+    "expected_sources": [
+      {
+        "source": "it_support_faq.md",
+        "section": "YubiKey"
+      },
+      {
+        "source": "security_policy.pdf",
+        "section": "Reporting security incidents"
+      }
+    ],
+    "must_include": [
+      "it-help|IT",
+      "security"
+    ],
+    "reference": "Report it immediately in #it-help and to security@nimbuscloud.example (within 1 hour)."
+  },
+  {
+    "id": "q20",
+    "type": "multi_doc",
+    "question": "By when do new joiners have to finish security awareness training?",
+    "expected_sources": [
+      {
+        "source": "onboarding_guide.md",
+        "section": "Week 1"
+      },
+      {
+        "source": "security_policy.pdf",
+        "section": "Training"
+      }
+    ],
+    "must_include": [
+      "7 days|seven days"
+    ],
+    "reference": "Within 7 days of joining; production access is blocked until it's done."
+  },
+  {
+    "id": "q21",
+    "type": "factual",
+    "question": "By what date should I submit my bank details to get paid this month?",
+    "expected_sources": [
+      {
+        "source": "onboarding_guide.md",
+        "section": "Week 1"
+      }
+    ],
+    "must_include": [
+      "25"
+    ],
+    "reference": "Before the 25th of the month, in HRPortal."
+  },
+  {
+    "id": "q22",
+    "type": "multi_doc",
+    "question": "How often are company laptops replaced?",
+    "expected_sources": [
+      {
+        "source": "it_support_faq.md",
+        "section": "laptop be replaced"
+      },
+      {
+        "source": "employee_handbook_2026.pdf",
+        "section": "Equipment"
+      }
+    ],
+    "must_include": [
+      "3 years|three years"
+    ],
+    "reference": "Every 3 years."
+  },
+  {
+    "id": "q23",
+    "type": "unanswerable",
+    "question": "Who is the CEO of NimbusCloud?",
+    "expected_sources": [],
+    "must_include": [],
+    "reference": ""
+  },
+  {
+    "id": "q24",
+    "type": "unanswerable",
+    "question": "What is NimbusCloud's current stock price?",
+    "expected_sources": [],
+    "must_include": [],
+    "reference": ""
+  },
+  {
+    "id": "q25",
+    "type": "unanswerable",
+    "question": "What's on the office cafeteria menu today?",
+    "expected_sources": [],
+    "must_include": [],
+    "reference": ""
+  },
+  {
+    "id": "q26",
+    "type": "unanswerable",
+    "question": "How many sick days do contractors get?",
+    "expected_sources": [],
+    "must_include": [],
+    "reference": "The handbook covers full-time employees only; contractors aren't mentioned."
+  },
+  {
+    "id": "q27",
+    "type": "unanswerable",
+    "question": "What does error NC-9999 mean?",
+    "expected_sources": [],
+    "must_include": [],
+    "reference": "NC-9999 is not a documented error code."
+  }
+]

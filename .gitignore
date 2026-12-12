@@ -1,0 +1,13 @@
+# Secrets
+.env
+
+# Generated (rebuilt by ingest.py / evaluate.py)
+storage/
+eval_results/
+
+# Python and tools
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
